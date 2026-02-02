@@ -14,21 +14,20 @@ export const metadata: Metadata = {
     default: "Rahul Jangir Work",
   },
   description:
-    "खम्माघणी! I'm Rahul Jangir — a full-stack developer, Linux tweaker, and embedded systems enthusiast, passionate about building clean, efficient, and powerful systems.",
+    "खम्माघणी! I'm Rahul Jangir — an Infrastructure & Software Engineer from Rajasthan. I manage machines, automate deployments, and build scalable systems.",
   keywords: [
-    "full-stack developer",
+    "infrastructure engineer",
+    "software engineer",
+    "DevOps",
     "Linux",
-    "embedded systems",
-    "Angular",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "AWS",
     "Next.js",
-    "Supabase",
-    "PostgreSQL",
-    "SQL Server",
-    "DWM",
-    "Suckless",
-    "developer portfolio",
+    "Angular",
     "Rahul Jangir",
-    "system architect",
+    "Rajasthan",
   ],
   authors: [{ name: "Rahul Jangir" }],
   creator: "Rahul Jangir",
@@ -37,8 +36,8 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://rahuljangir.work",
     siteName: "Rahul's Work",
-    title: "Rahul Jangir - Developer & System Architect",
-    description: "Explore the work of Rahul Jangir — full-stack developer, Linux optimizer, and passionate builder of modern software systems.",
+    title: "Rahul Jangir - Infrastructure & Software Engineer",
+    description: "Explore the work of Rahul Jangir — Infrastructure & Software Engineer from Rajasthan. DevOps, deployments, and full-stack development.",
     images: [
       {
         url: "https://rahuljangir.work/assets/profile-image.jpg", // Replace with actual image path
@@ -50,8 +49,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rahul Jangir - Full-Stack Developer & Linux Power User",
-    description: "Explore the projects and skills of Rahul Jangir, blending web development with system-level productivity.",
+    title: "Rahul Jangir - Infrastructure & Software Engineer",
+    description: "Explore the projects and skills of Rahul Jangir — Infrastructure & Software Engineer from Rajasthan.",
     images: [
       "https://rahuljangir.work/assets/profile-image.jpg", // Replace with actual image path
     ],

@@ -41,9 +41,8 @@ export default function Hero() {
             animate="visible"
             transition={{ delay: 0.2, duration: 0.5 }}
           >
-            <span className="text-palette-4">Software Engineer</span>, freelancer, and&nbsp;
-            <span className="text-palette-4">Digital Product Designer</span> from Rajasthan.
-            Passionate about my culture and about building efficient, scalable, user-friendly software.
+            <span className="text-palette-4">Infrastructure & Software Engineer</span> from Rajasthan.
+            I manage machines, automate deployments, and build scalable systems.
           </motion.p>
 
           <motion.div

@@ -39,7 +39,7 @@ export function ProfileCard({ className }: ProfileCardProps) {
         full_name: "Rahul Kumar Jangir",
         email: "rahuljangir.works@gmail.com",
         avatar_url: null, // Will use initials
-        bio: "Full Stack Developer passionate about building clean, efficient software. Love working with modern tech stack and contributing to open source.",
+        bio: "Infrastructure & Software Engineer passionate about managing machines, automating deployments, and building scalable systems.",
 
         // Location & timezone
         timezone: "Asia/Kolkata",
@@ -47,8 +47,8 @@ export function ProfileCard({ className }: ProfileCardProps) {
         city: "Jaipur",
 
         // Job info
-        title: "Full Stack Developer",
-        company: "Tech Innovations Pvt Ltd",
+        title: "Infrastructure & Software Engineer",
+        company: "",
         current_company: "Tech Innovations Pvt Ltd",
         location_description: "Rajasthan, India",
 
@@ -60,7 +60,7 @@ export function ProfileCard({ className }: ProfileCardProps) {
         twitter_url: "https://twitter.com/rahuljangir",
 
         // Developer info
-        skills: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "Docker", "AWS", "Git"],
+        skills: ["Linux", "Docker", "Kubernetes", "CI/CD", "AWS", "Next.js", "Angular", "TypeScript", "PostgreSQL"],
         career_level: "mid",
         years_experience: 3,
         open_to_job_offers: true,
